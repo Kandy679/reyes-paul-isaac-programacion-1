@@ -40,9 +40,7 @@ def programa_scratch():
     # ask "¿Wachaste ese backflip?" and wait
     respuesta_backflip = input("¿Wachaste ese backflip? ")
 
-    # set "mi variable" to 0
-    mi_variable = 0
-
+   
     # if answer = "Si" then / else
     if respuesta_backflip.strip().lower() == "si":
         print("Yippie!! :D")
